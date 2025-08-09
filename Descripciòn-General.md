@@ -99,7 +99,7 @@ Rastreo del pedido en mapa.
 
 
 
-8. Flujos de Uso (Ejemplo: Cliente)
+ Flujos de Uso (Ejemplo: Cliente)
 
 1. Usuario abre la app e inicia sesión.
 
