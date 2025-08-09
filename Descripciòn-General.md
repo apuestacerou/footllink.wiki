@@ -1,4 +1,4 @@
-[Práctica.docx](https://github.com/user-attachments/files/21694173/Practica.docx)
+
 Práctica – Aplicación de Delivery Innovadora
 
 Nombre Propuesto: FoodLink+
@@ -85,6 +85,7 @@ Diagrama de Casos de Uso (Usuarios, restaurantes, repartidores y administrador).
 
 
 7- MOCKUPS/WIREFRAMES
+Usamos figma : https://www.figma.com/design/sBFgrJG8SpmPChn1V5YJYm/Sin-t%C3%ADtulo?node-id=0-1&p=f&t=21DAVRv8WTnihpO3-0
 
 Pantalla de inicio de sesión.
 
