@@ -5,7 +5,7 @@ Nombre Propuesto: FoodLink+
 Descripción General:
 FoodLink+ es una aplicación de delivery de comida que conecta a usuarios, restaurantes y repartidores. Su innovación radica en incorporar inteligencia artificial para sugerir platos según preferencias alimenticias, historial de pedidos y estado de ánimo del usuario, además de incluir un modo ecológico que prioriza restaurantes sostenibles y entregas en transporte no contaminante.
 
-1. Requisitos Funcionales
+1- Requisitos Funcionales
 
 RF1: El usuario podrá registrarse e iniciar sesión con correo
 RF2: El usuario podrá buscar restaurantes por ubicación, tipo de comida y precio.
@@ -24,7 +24,7 @@ RF8: El sistema permitirá calificar restaurante y repartidor.
 
 RF9: El sistema recomendará comidas usando IA basada en hábitos.
 
-2. Requisitos No Funcionales
+2- Requisitos No Funcionales
 
 RNF1: La app debe cargar el menú de un restaurante.
 
@@ -37,7 +37,7 @@ RNF4: El sistema debe ser escalable para manejar más de 10,000 usuarios simult�
 RNF5: La interfaz debe ser intuitiva y responsiva (móvil y web).
 
 
-3. Historias de Usuario (MVP)
+3- Historias de Usuario (MVP)
 
 HU1: Como usuario, quiero registrarme fácilmente para empezar a pedir comida.
 
@@ -52,7 +52,7 @@ HU5: Como repartidor, quiero recibir alertas de nuevos pedidos para decidir si a
 HU6: Como usuario, quiero recibir sugerencias personalizadas de comida para descubrir nuevos platos.
 
 
-4. Actores o Tipos de Usuario
+4- Actores o Tipos de Usuario
 
 Cliente: Persona que pide la comida.
 
@@ -63,7 +63,7 @@ Repartidor: Persona que entrega los pedidos.
 Administrador: Supervisa y gestiona la plataforma.
 
 
-5. Sistemas Externos Involucrados
+5- Sistemas Externos Involucrados
 
 Pasarela de pagos (PayU, Stripe, PayPal).
 
@@ -77,14 +77,14 @@ Plataforma de autenticación (OAuth Google)
 
 
 
-6. Diagramas UML
+6- Diagramas UML
 
 Diagrama de Casos de Uso (Usuarios, restaurantes, repartidores y administrador).
 
 
 
 
-
+7- MOCKUPS/WIREFRAMES
 
 Pantalla de inicio de sesión.
 
@@ -99,7 +99,7 @@ Rastreo del pedido en mapa.
 
 
 
- Flujos de Uso (Ejemplo: Cliente)
+8- Flujos de Uso (Ejemplo: Cliente)
 
 1. Usuario abre la app e inicia sesión.
 
