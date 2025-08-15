@@ -3,7 +3,7 @@ Práctica – Aplicación de Delivery Innovadora
 
 Nombre Propuesto: FoodLink+
 Descripción General:
-FoodLink+ es una aplicación de delivery de comida que conecta a usuarios, restaurantes y repartidores. Su innovación radica en incorporar inteligencia artificial para sugerir platos según preferencias alimenticias, historial de pedidos y estado de ánimo del usuario, además de incluir un modo ecológico que prioriza restaurantes sostenibles y entregas en transporte no contaminante.
+FoodLink+ es una aplicación de delivery de comida que conecta a usuarios, restaurantes y repartidores. Su innovación radica en sugerir platos según  historial de pedidos y estado de ánimo del usuario, además de incluir un modo ecológico que prioriza restaurantes sostenibles y entregas en transporte no contaminante.
 
 1- Requisitos Funcionales
 
@@ -22,7 +22,7 @@ RF7: El usuario podrá rastrear el pedido en mapa en tiempo real.
 
 RF8: El sistema permitirá calificar restaurante y repartidor.
 
-RF9: El sistema recomendará comidas usando IA basada en hábitos.
+
 
 2- Requisitos No Funcionales
 
